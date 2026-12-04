@@ -55,8 +55,8 @@ has read access to Storage and Yjs.
 
 The plugin connects to the official hosted endpoint at
 `https://mcp.liveblocks.io/mcp` over HTTP. It does not install or run a local
-server. Codex, Claude Code, and Cursor use their respective plugin MCP configs
-in `.codex-plugin/mcp.json`, `.mcp.json`, and `.cursor-plugin/mcp.json`.
+server. Codex, Claude Code, and Cursor all use the shared MCP config in
+`.mcp.json`.
 
 OAuth is the default: install the plugin, start a new agent session, and follow
 your client's sign-in prompt to connect your Liveblocks account.

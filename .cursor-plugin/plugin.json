@@ -27,5 +27,5 @@
     "mcp"
   ],
   "skills": "./skills/",
-  "mcpServers": "./.cursor-plugin/mcp.json"
+  "mcpServers": "./.mcp.json"
 }
