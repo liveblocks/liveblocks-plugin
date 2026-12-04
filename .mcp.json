@@ -1,6 +1,8 @@
 {
-  "liveblocks": {
-    "type": "http",
-    "url": "https://mcp.liveblocks.io/mcp"
+  "mcpServers": {
+    "liveblocks": {
+      "type": "http",
+      "url": "https://mcp.liveblocks.io/mcp"
+    }
   }
 }
