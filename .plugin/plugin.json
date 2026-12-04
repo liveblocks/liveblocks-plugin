@@ -1,6 +1,6 @@
 {
   "name": "liveblocks",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Realtime collaboration for your app. Add agent skills and MCP server configuration for Liveblocks and Yjs.",
   "author": {
     "name": "Liveblocks",

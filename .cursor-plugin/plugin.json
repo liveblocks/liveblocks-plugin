@@ -1,7 +1,7 @@
 {
   "name": "liveblocks",
   "displayName": "Liveblocks",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "logo": "assets/logo.svg",
   "description": "Realtime collaboration for your app. Add agent skills and rules to ship rooms, presence, storage, comments, Yjs sync, and auth with concrete best practices.",
   "license": "Apache-2.0",

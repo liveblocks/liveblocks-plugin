@@ -1,6 +1,6 @@
 {
   "name": "liveblocks",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Realtime collaboration for your app. Add agent skills and rules to ship rooms, presence, storage, comments, Yjs sync, and auth with concrete best practices.",
   "author": {
     "name": "Liveblocks",
