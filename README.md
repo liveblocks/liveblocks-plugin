@@ -53,14 +53,25 @@ giving agents tool access to create, modify, and delete different aspects of
 Liveblocks such as rooms, threads, comments, notifications, and more. It also
 has read access to Storage and Yjs.
 
-Set a development project secret key before starting your coding agent:
+The plugin connects to the official hosted endpoint at
+`https://mcp.liveblocks.io/mcp` over HTTP. It does not install or run a local
+server. Codex, Claude Code, and Cursor use their respective plugin MCP configs
+in `.codex-plugin/mcp.json`, `.mcp.json`, and `.cursor-plugin/mcp.json`.
 
-```bash
-export LIVEBLOCKS_SECRET_KEY="sk_..."
-```
+OAuth is the default: install the plugin, start a new agent session, and follow
+your client's sign-in prompt to connect your Liveblocks account.
+The server's tools can inspect and modify data in the connected project, so
+review the requested access during sign-in. Check that the Liveblocks MCP tools
+appear in your client before using them.
 
-Do not use a production secret key. The MCP server gives your agent direct
-access to inspect and modify data in that Liveblocks project.
+API-key authentication is an optional alternative for clients that support a
+custom bearer token. Create a secret key for a development project in the
+[Liveblocks dashboard](https://liveblocks.io/dashboard) and configure your
+client to send it in an `Authorization: Bearer` header, following the
+[hosted-server instructions](https://github.com/liveblocks/liveblocks-mcp-server#hosted-server).
+For Codex, use `bearer_token_env_var = "LIVEBLOCKS_SECRET_KEY"` with the same
+server URL in your local MCP configuration. Keep the key out of this repository
+and never use a production project secret key.
 
 ## When to use
 
