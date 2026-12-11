@@ -10,8 +10,8 @@
 # Liveblocks plugin
 
 The Liveblocks plugin helps AI coding assistants write Liveblocks and Yjs code.
-It bundles agent skills, MCP server configuration, and instruction files for
-AI coding tools.
+It bundles agent skills and MCP server configuration for AI coding tools, plus
+an instruction file for GitHub Copilot.
 
 ## Install
 
@@ -36,7 +36,8 @@ skills and MCP server are available.
 
 The `plugins` CLI currently installs the plugin automatically for Claude Code,
 Cursor, and OpenAI Codex. Grok Build and GitHub Copilot can use the repository's
-plugin manifest, skills, MCP configuration, and instruction files directly.
+plugin manifest, skills, and MCP configuration directly. GitHub Copilot also
+reads `.github/copilot-instructions.md`.
 
 ## Available skills
 
