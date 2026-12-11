@@ -11,6 +11,7 @@
     "url": "https://liveblocks.io"
   },
   "homepage": "https://liveblocks.io",
+  "documentationUrl": "https://liveblocks.io/docs/integrations/claude-code",
   "privacyPolicyUrl": "https://liveblocks.io/privacy",
   "repository": "https://github.com/liveblocks/liveblocks-plugin",
   "keywords": [
