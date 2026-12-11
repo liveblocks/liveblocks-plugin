@@ -1,6 +1,7 @@
 {
   "name": "liveblocks",
   "displayName": "Liveblocks",
+  "icon": "./assets/icon.png",
   "description": "Realtime collaboration for your app. Add agent skills and rules to ship rooms, presence, storage, comments, Yjs sync, and auth with concrete best practices.",
   "version": "1.1.0",
   "license": "Apache-2.0",
@@ -10,6 +11,7 @@
     "url": "https://liveblocks.io"
   },
   "homepage": "https://liveblocks.io",
+  "documentationUrl": "https://liveblocks.io/docs/integrations/claude-code",
   "privacyPolicyUrl": "https://liveblocks.io/privacy",
   "repository": "https://github.com/liveblocks/liveblocks-plugin",
   "keywords": [
