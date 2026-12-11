@@ -1,7 +1,6 @@
 {
   "name": "liveblocks",
   "displayName": "Liveblocks",
-  "logo": "assets/logo.svg",
   "description": "Realtime collaboration for your app. Add agent skills and rules to ship rooms, presence, storage, comments, Yjs sync, and auth with concrete best practices.",
   "version": "1.1.0",
   "license": "Apache-2.0",
@@ -11,6 +10,7 @@
     "url": "https://liveblocks.io"
   },
   "homepage": "https://liveblocks.io",
+  "privacyPolicyUrl": "https://liveblocks.io/privacy",
   "repository": "https://github.com/liveblocks/liveblocks-plugin",
   "keywords": [
     "liveblocks",
